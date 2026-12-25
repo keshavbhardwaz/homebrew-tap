@@ -1,8 +1,8 @@
 class Speedsentry < Formula
   desc "Menu bar download speed monitor with alerts and IST incident history"
   homepage "https://github.com/keshavbhardwaz/speedsentry"
-  url "https://github.com/keshavbhardwaz/speedsentry/archive/refs/tags/v0.3.0.tar.gz"
-  sha256 "595e3e6ba296178a68cf5f584bf118326791f1bfeeaa32db5f8fe78a50ceb7a5"
+  url "https://github.com/keshavbhardwaz/speedsentry/archive/refs/tags/v0.3.1.tar.gz"
+  sha256 "79a364c66bbcd47ff0056aa468f51e12d66ebe6225195fd635410afcffd1994c"
   license "MIT"
 
   depends_on macos: :ventura
